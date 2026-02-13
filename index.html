@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Special Someone ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="envelope-wrapper" class="envelope-wrapper">
+        <div class="envelope">
+            <div class="flap"></div>
+            <div class="letter">
+                <p>To My Special Someone...</p>
+                <span class="click-hint">Click to open</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="stars-container" id="stars"></div>
+
+    <main class="container hidden-content">
+        <section class="hero-section">
+            <h1 class="hero-title">Happy Valentine's Day</h1>
+            <p class="hero-subtitle">You make my heart skip a beat, every single day...</p>
+        </section>
+
+        <section class="valentine-question-card glass-card">
+            <h2>Will you be my Valentine?</h2>
+            <div class="button-group">
+                <button id="btn-yes" class="btn btn-primary">Yes, I'd love to!</button>
+                <button id="btn-no" class="btn btn-secondary">No</button>
+            </div>
+            <div id="response-message" class="hidden">
+                <h3>You made me the happiest person! ❤️</h3>
+                <p id="romantic-quote" class="romantic-quote"></p>
+                <div class="image-showcase">
+                    <img id="romantic-image" src="" alt="Romantic Memory" class="hidden glass-img">
+                </div>
+
+                <div id="secret-reasons" class="hidden">
+                    <p class="reasons-title">Click the hearts to see why I love you...</p>
+                    <div class="reasons-grid">
+                        <div class="reason-heart" onclick="revealReason(this, 'Your beautiful smile')">❤️</div>
+                        <div class="reason-heart" onclick="revealReason(this, 'How kind you are')">❤️</div>
+                        <div class="reason-heart" onclick="revealReason(this, 'You make me laugh')">❤️</div>
+                        <div class="reason-heart" onclick="revealReason(this, 'Your amazing soul')">❤️</div>
+                    </div>
+                </div>
+
+                <p class="footer-note">I can't wait to spend this special day with you.</p>
+            </div>
+        </section>
+
+        <div class="floating-hearts" id="hearts"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
